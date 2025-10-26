@@ -1,0 +1,1 @@
+export const serverURL = "https://nutrition-planner-server.onrender.com"
